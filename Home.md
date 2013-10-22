@@ -1,4 +1,13 @@
-Welcome to the btr-ino wiki! In this repository you will find some code samples for Arduino.
+<table>
+    <tr>
+        <td> 
+Welcome to the btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>.
+        </td>
+        <td> 
+<img alt="camera picture" src="http://www.beta-robots.com/gitHubImgs/arduino.jpg">
+        </td>
+    </tr>
+</table>
 
 Available code
 * [vexMotor](wiki/vexMotor): Moving a VEX DC motor

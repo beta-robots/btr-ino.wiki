@@ -2,7 +2,7 @@ This sample moves [VEX-393](http://www.vexforum.com/wiki/2-Wire_Motor_393) or [V
 <table>
     <tr>
         <td> 
-<img alt="vexMotorDiagram" src="http://www.beta-robots.com/gitHubImgs/vexMotorDiagram.jpg">
+<img alt="vexMotorDiagram" src="http://www.beta-robots.com/gitHubImgs/vexMotorDiagram.png">
         </td>
         <td> 
 <img alt="vexMotorSetUp" src="http://www.beta-robots.com/gitHubImgs/vexMotorSetUp.jpg">

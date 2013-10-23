@@ -1,7 +1,9 @@
 <table>
     <tr>
         <td> 
-Welcome to the btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>. Do not hesitate to download and improve them. We would appreciate to receive feedback from your experience. Thanks !
+Welcome to the btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>.
+<br>
+Do not hesitate to download and improve them. We would appreciate to receive feedback from your experience. Thanks !
         </td>
         <td> 
 <img alt="arduino picture" src="http://www.beta-robots.com/gitHubImgs/arduinoUno.jpg">

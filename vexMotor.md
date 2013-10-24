@@ -10,7 +10,7 @@ This sample moves [VEX-393](http://www.vexforum.com/wiki/2-Wire_Motor_393) or [V
     </tr>
 </table>
 
-### How to get and build the code
+### How to get the code
 Move to your favorited folder and just clone:
 ```shell
 $ git clone https://github.com/beta-robots/btr-ino.git vexMotor

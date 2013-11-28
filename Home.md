@@ -12,5 +12,6 @@ Do not hesitate to download and improve them. We would appreciate to receive fee
 </table>
 
 Available code
+* [liquidLevel](wiki/liquidLevel): Reading a liquid level sensor and illuminate a LED bar. 
 * [vexMotor](wiki/vexMotor): Moving a VEX DC motor
 

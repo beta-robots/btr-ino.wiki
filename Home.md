@@ -1,7 +1,7 @@
 <table>
     <tr>
         <td> 
-Welcome to the [Beta Robots] (http://www.beta-robots.com) btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>.
+Welcome to the <a href="http://www.beta-robots.com" target="_blank">Beta Robots</a> btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>.
 <br>
 Do not hesitate to download and improve them. We would appreciate to receive feedback from your experience. Thanks !
         </td>

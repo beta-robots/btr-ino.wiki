@@ -27,7 +27,7 @@ Several design criterias are taken into account:
 * Maximize the range in the voltage divider, in order to maximize the ratio volt/ADC-step.  
 * Do not use extra circuitry to adapt the voltage value, such as operational amplifiers , to keep simplicity.
 
-The next plot has been obtained with the file [.sce] (). It relates the maximum, minimum and range voltage at the voltage divider point, with the value of the Rd. We see that the best choice (maximizes range) is about 700 ohm, but going a little bit on the right of the maximum, we loose very few optimality, but we can work with the ADC reference voltage og 1023, which allows the arduino to have much more steps to represent the readings. 
+The next plot has been obtained with the provided file [voltageDivider.sce] (liquidLevel/voltageDivider.sce). It relates the maximum, minimum and range voltage at the voltage divider point, with the value of the Rd. We see that the best choice (maximizes range) is about 700 ohm, but going a little bit on the right of the maximum, we loose very few optimality, but we can work with the ADC reference voltage og 1023, which allows the arduino to have much more steps to represent the readings. 
 
 
 

@@ -18,7 +18,7 @@ $ git clone https://github.com/beta-robots/btr-ino.git liquidLevel
 ```
 
 ### About the voltage divider
-eTape sensor readings are get through a voltage divider, so this point is critical in the final performance of the system. After a voltage divider, the arduino board will convert such voltage to a digital value through a 10bits Analog-Digital Converter (ADC). We can configure the reference voltage of the arduino ADC, which indicates the top voltage value to set all bits to 1, that is vd=vref -> ADC value = 1023 (2^10). 
+eTape sensor readings are got through a voltage divider, so this point is critical in the final performance of the system. After a voltage divider, the arduino board will convert such voltage to a digital value through a 10bits Analog-Digital Converter (ADC). We can configure the reference voltage of the arduino ADC, which indicates the top voltage value to set all bits to 1, that is vd=vref -> ADC value = 1023 (2^10). 
 
 Several design criterias are taken into account: 
 * Use only one battery, for simplicity, portability, size, ... reasons.

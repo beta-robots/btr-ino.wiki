@@ -18,16 +18,16 @@ $ git clone https://github.com/beta-robots/btr-ino.git liquidLevel
 ```
 
 ### About the voltage divider
-The sensor reading is done through a voltage divider, so this point is critical in the final performance of the system. After a voltage divider, the arduino board will convert such voltage to a digital value through a 10bits Analog-Digital Converter (ADC). We can configure the reference voltage of the arduino ADCA, which indicates the top voltage value to set all bits to 1 (2^10=1023). 
+eTape sensor readings are get through a voltage divider, so this point is critical in the final performance of the system. After a voltage divider, the arduino board will convert such voltage to a digital value through a 10bits Analog-Digital Converter (ADC). We can configure the reference voltage of the arduino ADC, which indicates the top voltage value to set all bits to 1, that is vd=vref -> ADC value = 1023 (2^10). 
 
 Several design criterias are taken into account: 
 * Use only one battery, for simplicity, portability, size, ... reasons.
 * Use regulated voltage on the top of the voltage divider, to get more accurate readings.
 * Use some of the arduino embedded regulated voltages (1.1, 3.3, 5.0), for simplicity reasons.
 * Maximize the range in the voltage divider, in order to maximize the ratio volt/ADC-step.  
-* Do not use extra circuitry to adapt the voltage value, such as operational amplifiers , to keep simplicity.
+* Do not use extra circuitry to adapt the voltage value, such as operational amplifiers, to keep simplicity.
 
-The next plot has been obtained with the provided [Scilab](http://www.scilab.org) script voltageDivider.sce. This plot relates the maximum, minimum and range voltage at the voltage divider point, with the value of the Rd. It can be seen that the best choice for Rd (maximizes range) is about 700 ohm. However, going a little bit on the right of the maximum, we loose very few optimality, but we can work with the ADC reference voltage of 3.3V, which allows the arduino to have much more resolution at the ADC side.
+The next plot has been obtained with the [Scilab](http://www.scilab.org) script voltageDivider.sce (provided in the folder). This plot relates the maximum, minimum and range voltage at the voltage divider point, with the value of the Rd. It can be seen that the best choice for Rd (maximizes range) is about 700 ohm. However, going a little bit on the right of the maximum, we loose very few optimality, but we can work with the ADC reference voltage of 3.3V, which allows the arduino to have much more resolution at the ADC side.
 
 ![Image: eTape voltage divider plot](http://www.beta-robots.com/gitHubImgs/eTapeVdivider.png)
 

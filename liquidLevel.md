@@ -3,10 +3,10 @@ This code reads the resitance (through a voltage divider) reported by an eTape l
 <table style="margin: auto;">
     <tr>
         <td> 
-<img alt="liquidLevelDiagram" src="http://www.beta-robots.com/gitHubImgs/liquidLevelDiagram.png">
+<img style="width: 398px;" alt="liquidLevelDiagram" src="http://www.beta-robots.com/gitHubImgs/liquidLevelDiagram.png">
         </td>
         <td> 
-<img alt="liquidLevelSetUp" src="http://www.beta-robots.com/gitHubImgs/liquidLevelSetUp.jpg">
+<img style="width: 415px;" alt="liquidLevelSetUp" src="http://www.beta-robots.com/gitHubImgs/liquidLevelSetUp.jpg">
         </td>
     </tr>
 </table>

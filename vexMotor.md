@@ -2,10 +2,10 @@ This sample moves [VEX-393](http://www.vexforum.com/wiki/2-Wire_Motor_393) or [V
 <table style="margin: auto;">
     <tr>
         <td> 
-<img alt="vexMotorDiagram" src="http://www.beta-robots.com/gitHubImgs/vexMotorDiagram.png">
+<img style="width: 365px;" alt="vexMotorDiagram" src="http://www.beta-robots.com/gitHubImgs/vexMotorDiagram.png">
         </td>
         <td> 
-<img alt="vexMotorSetUp" src="http://www.beta-robots.com/gitHubImgs/vexMotorSetUp.jpg">
+<img style="width: 400px;" alt="vexMotorSetUp" src="http://www.beta-robots.com/gitHubImgs/vexMotorSetUp.jpg">
         </td>
     </tr>
 </table>

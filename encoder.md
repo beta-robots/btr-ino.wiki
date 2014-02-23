@@ -1,14 +1,12 @@
-Reading an incremental encoder through interrupts and outputs rotational rate at 5Hz. The program uses the A and B(quadrature) signals of an incremental encoder (Hohner serie11), to compute rotational rate with the sense of rotation.
-
-http://hohner.es/producto-fichas/serie-11/
+This set-up and program reads an incremental encoder through interrupts and outputs rotational rate at 5Hz. The program uses the A and B(quadrature) signals of an incremental encoder, model [Hohner serie11] (http://hohner.es/producto-fichas/serie-11/), to compute rotational rate with the sense of rotation.
 
 <table style="margin: auto;">
     <tr>
         <td> 
-<img style="width: 398px;" alt="liquidLevelDiagram" src="http://www.beta-robots.com/gitHubImgs/liquidLevelDiagram.png">
+<img style="width: 398px;" alt="encoderDiagram" src="http://www.beta-robots.com/gitHubImgs/encoderDiagram.png">
         </td>
         <td> 
-<img style="width: 415px;" alt="liquidLevelSetUp" src="http://www.beta-robots.com/gitHubImgs/liquidLevelSetUp.jpg">
+<img style="width: 415px;" alt="encoderSetUp" src="http://www.beta-robots.com/gitHubImgs/encoderSetUp.jpg">
         </td>
     </tr>
 </table>

@@ -12,6 +12,7 @@ Do not hesitate to download and improve them. We would appreciate to receive fee
 </table>
 
 Available code
+* [encoder](wiki/encoder): Reading an incremental encoder.
 * [liquidLevel](wiki/liquidLevel): Reading a liquid level sensor and illuminate a LED bar. 
 * [vexMotor](wiki/vexMotor): Moving a VEX DC motor
 

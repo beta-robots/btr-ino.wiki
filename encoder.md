@@ -1,0 +1,1 @@
+Reading an incremental encoder through interrupts and outputs rotational rate at 5Hz. 

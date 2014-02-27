@@ -16,3 +16,8 @@ Move to your favorited folder and just clone:
 ```shell
 $ git clone https://github.com/beta-robots/btr-ino.git encoder
 ```
+
+### Serial Output
+The output through the serial port of arduino is as follows:
+```shell
+[timestamp in milliseconds from the start of arduino] [pulse counter increment/decrement following sense of rotation (#pulses)] [rotational rate (º/s)]

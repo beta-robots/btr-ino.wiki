@@ -12,9 +12,13 @@ This program, with the corresponding set-up, reads an incremental encoder throug
 </table>
 
 ### How to get the code
-Move to your favorited folder and just clone:
+Move to your favorited folder and just clone the btr-ino repository:
 ```shell
-$ git clone https://github.com/beta-robots/btr-ino.git encoder
+$ git clone https://github.com/beta-robots/btr-ino.git
+```
+Then move to btr-ino/encoder:
+```shell
+$ cd btr-ino/encoder
 ```
 
 ### Serial Output

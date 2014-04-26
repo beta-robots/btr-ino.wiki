@@ -16,10 +16,7 @@ Move to your favorited folder and just clone the btr-ino repository:
 ```shell
 $ git clone https://github.com/beta-robots/btr-ino.git
 ```
-Then move to btr-ino/encoder:
-```shell
-$ cd btr-ino/encoder
-```
+You will find the code at btr-ino/encoder folder.
 
 ### Serial Output
 The output through the serial port of arduino is as follows:

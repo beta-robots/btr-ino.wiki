@@ -25,4 +25,4 @@ The output through the serial port of arduino is as follows:
 ```
 
 ### Contact 
-You can report bugs or pose questions by mailing to devel[-AT-]beta-robots.com
+You can report bugs or pose questions by mailing to devel [AT] beta-robots.com

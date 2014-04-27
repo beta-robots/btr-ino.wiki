@@ -16,3 +16,7 @@ Move to your favorited folder and just clone the btr-ino repository:
 $ git clone https://github.com/beta-robots/btr-ino.git
 ```
 You will find the code at btr-ino/vexMotor folder.
+
+### Contact 
+You can report bugs or pose questions by mailing to devel[-AT-]beta-robots.com
+

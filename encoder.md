@@ -22,3 +22,6 @@ You will find the code at btr-ino/encoder folder.
 The output through the serial port of arduino is as follows:
 ```shell
 [milliseconds from the start of arduino] [pulse counter following sense of rotation (#pulses)] [rotational rate (º/s)]\n
+
+### Contact 
+You can report bugs or pose questions by mailing to devel[-AT-]beta-robots.com

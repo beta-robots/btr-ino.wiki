@@ -32,3 +32,5 @@ The next plot has been obtained with the [Scilab](http://www.scilab.org) script 
 
 ![Image: eTape voltage divider plot](http://www.beta-robots.com/gitHubImgs/eTapeVdivider.png)
 
+### Contact 
+You can report bugs or pose questions by mailing to devel[-AT-]beta-robots.com

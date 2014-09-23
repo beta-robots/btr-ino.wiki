@@ -1,15 +1,8 @@
-<table>
-    <tr>
-        <td> 
 Welcome to the <a href="http://www.beta-robots.com" target="_blank">Beta Robots</a> btr-ino wiki! In this repository you will find some code samples for <a href="http://arduino.cc/" target="_blank"> Arduino</a>, as well as their related circuit diagrams.
-<br>
+
 Do not hesitate to download and improve them. We would appreciate to receive feedback from your experience. Thanks !
-        </td>
-        <td> 
-<img style="width: 223px;" alt="arduino picture" src="http://www.beta-robots.com/gitHubImgs/arduinoUno.jpg">
-        </td>
-    </tr>
-</table>
+
+![arduinoUno.jpg](http://www.beta-robots.com/gitHubImgs/arduinoUno.jpg)
 
 Available code
 * [encoder](wiki/encoder): Reading an incremental encoder.

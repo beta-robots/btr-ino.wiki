@@ -7,5 +7,6 @@ Do not hesitate to download and improve them. We would appreciate to receive fee
 Available code
 * [encoder](wiki/encoder): Reading an incremental encoder.
 * [liquidLevel](wiki/liquidLevel): Reading a liquid level sensor and illuminate a LED bar. 
+* [relay](wiki/relay): Switching a relay.
 * [vexMotor](wiki/vexMotor): Moving a VEX DC motor
 

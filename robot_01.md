@@ -5,7 +5,7 @@ Move to your favorited folder and just clone the btr-ino repository:
 ```shell
 $ git clone https://github.com/beta-robots/btr-ino.git
 ```
-You will find the code at btr-ino/robot1 folder.
+You will find the code at btr-ino/robot_01 folder.
 
 ### Serial Output
 The output through the serial port of arduino is as follows:

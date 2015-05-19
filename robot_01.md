@@ -1,7 +1,5 @@
 This sample combines the reading of an ultrasound range sensor with the actuation of a DC VEX motor, so motor rotational velocity is proportional to range measured by the ultrasound sensor. 
 
-![encoderSetUp.jpg](http://www.beta-robots.com/gitHubImgs/encoderSetUp.jpg)
-
 ### How to get the code
 Move to your favorited folder and just clone the btr-ino repository:
 ```shell

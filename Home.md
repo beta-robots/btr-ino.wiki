@@ -8,5 +8,6 @@ Available code
 * [encoder](wiki/encoder): Reading an incremental encoder.
 * [liquidLevel](wiki/liquidLevel): Reading a liquid level sensor and illuminate a LED bar. 
 * [relay](wiki/relay): Switching a relay.
+* [robot_01](wiki/robot_01): Combining a ultrasound range sensor with a DC motor.
 * [vexMotor](wiki/vexMotor): Moving a VEX DC motor
 

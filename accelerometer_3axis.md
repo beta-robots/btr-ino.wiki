@@ -5,7 +5,8 @@ This program, with the corresponding Arduino set-up, reads data from the 3-axis 
 ### How to get the code
 Move to your favorited folder and just clone the btr-ino repository:
 ```shell
-$ git clone https://github.com/beta-robots/btr-ino```
+$ git clone https://github.com/beta-robots/btr-ino
+```
 You will find the code at accelerometer_3axis folder.
 
 ### Contact 

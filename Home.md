@@ -6,6 +6,7 @@ Do not hesitate to download and improve them. We would appreciate to receive fee
 
 Available code
 * [accelerometer_3axis](wiki/accelerometer_3axis): Reading from a 3 axis accelerometer.
+* [dc_motor_controller](wiki/dc_motor_controller): Controlling a DC motor with a motor driver.
 * [encoder](wiki/encoder): Reading an incremental encoder.
 * [liquidLevel](wiki/liquidLevel): Reading a liquid level sensor and illuminate a LED bar. 
 * [relay](wiki/relay): Switching a relay.
